@@ -1,6 +1,6 @@
 # ROBOMECH-LaTeX
 
-A template of the Robotics and Mechatronics Conference (ROBOMECH) with an improved LaTeX compatibility, for less painful manuscript preparation.
+A template of the Robotics and Mechatronics Conference (ROBOMECH) with improved LaTeX compatibility, for less painful manuscript preparation.
 
 （日本語の説明はこの下にあります。）
 
@@ -22,7 +22,8 @@ The modifications have been kept to a minimum.
 ## 🛠️ Compilation Steps
 
 On Overleaf, select LuaLaTeX as the compiler of the project.
-On a computer with TeX Live, run the following command:
+On a computer, install TeX Live (https://tug.org/texlive/) and Ghostscript (https://www.ghostscript.com/), which converts the example figure `fig1.eps`.
+Then run the following command:
 
 ```bash
 latexmk -lualatex template_robomech_utf8.tex
@@ -42,7 +43,7 @@ Overleafなどのコラボレーションツールで利用できるように、
 それ以外の変更は最小限にしました。
 
 OverleafではコンパイラーにLuaLaTeXを選びます。
-TeX Liveを入れたパソコンでは、上のコマンドでコンパイルできます。
+パソコンでは、TeX Liveと、サンプルの図 `fig1.eps` を変換するGhostscriptを入れてから、上のコマンドでコンパイルします。
 
 2017年の書式に基づいているため、投稿の前に最新の執筆要項を https://robomech.org/ で確認してください。
 
