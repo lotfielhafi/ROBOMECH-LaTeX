@@ -1,31 +1,56 @@
 # ROBOMECH-LaTeX
 
-（日本語訳はこの下にあります。）
+A template of the Robotics and Mechatronics Conference (ROBOMECH) with an improved LaTeX compatibility, for less painful manuscript preparation.
 
-## Template Files
+（日本語の説明はこの下にあります。）
 
-This package improves the LaTeX compatibility of the Robotics and Mechatronics Conference (ROBOMECH) template for less painful manuscript preparation.
+[![LaTeX](<https://img.shields.io/badge/LaTeX-Language-blue?logo=latex&logoColor=white>)](https://www.latex-project.org/)
+[![Overleaf](<https://img.shields.io/badge/Overleaf-Editor-blue?logo=overleaf&logoColor=white>)](https://www.overleaf.com/)
 
-The template has been edited to be used with modern collaborative tools such as [ShareLaTeX](https://www.sharelatex.com/) by removing all pLaTeX dependencies from the official template files of ROBOMECH 2017 found at [http://robomech.org/2017/en/papersubmit/](http://robomech.org/2017/en/papersubmit/). The modifications have been kept to a minimum.
+## 📄 Template Files
 
-The current version has been confirmed to work with the following tools (using the LuaLaTeX compiler):
-* ShareLaTeX: [https://www.sharelatex.com/](https://www.sharelatex.com/)
-* Overleaf: [https://www.overleaf.com/](https://www.overleaf.com/)
+The template has been edited to work with modern collaborative tools such as Overleaf, by removing all pLaTeX dependencies from the official template files of ROBOMECH 2017.
+The modifications have been kept to a minimum.
 
-This work could not have been done without the help of the following packages:
-* BXjscls: [https://github.com/zr-tex8r/BXjscls](https://github.com/zr-tex8r/BXjscls)
-* LuaTeX-ja: [https://www.ctan.org/pkg/luatexja?lang=en](https://www.ctan.org/pkg/luatexja?lang=en)
+- `template_robomech_utf8.tex` is the example paper.
+- `robomech.sty` is the style of the conference.
+- `fig1.eps` is the example figure.
 
-## テンプレートファイル
+> [!IMPORTANT]
+> The files follow the format of 2017, so check the current rules of the conference before submitting, at https://robomech.org/.
 
-このパッケージでROBOMECHのテンプレートファイルを簡単にオンラインツールで編集できます。
+## 🛠️ Compilation Steps
 
-[ShareLaTeX](https://www.sharelatex.com/)などの最新のコラボレーションツールを利用するために編集されており、ROBOMECH 2017の公式テンプレートファイル（[http://robomech.org/2017/papersubmit/](http://robomech.org/2017/papersubmit/)）から、pLaTeXの依存性をすべて削除しています。それ以上の変更は最小限にしました。
+On Overleaf, select LuaLaTeX as the compiler of the project.
+On a computer with TeX Live, run the following command:
 
-LuaLaTeXコンパイラーを設定すれば、下記のツールを利用できます。
-* ShareLaTeX: [https://www.sharelatex.com/](https://www.sharelatex.com/)
-* Overleaf: [https://www.overleaf.com/](https://www.overleaf.com/)
+```bash
+latexmk -lualatex template_robomech_utf8.tex
+```
+
+## 📚 Related Packages
+
+This work could not have been done without the help of the following packages.
+
+- BXjscls: https://github.com/zr-tex8r/BXjscls
+- LuaTeX-ja: https://www.ctan.org/pkg/luatexja
+
+## 🇯🇵 日本語の説明
+
+このパッケージを使うと、ROBOMECHのテンプレートファイルをオンラインツールで簡単に編集できます。
+Overleafなどのコラボレーションツールで利用できるように、ROBOMECH 2017の公式テンプレートファイルからpLaTeXの依存性をすべて削除しています。
+それ以外の変更は最小限にしました。
+
+OverleafではコンパイラーにLuaLaTeXを選びます。
+TeX Liveを入れたパソコンでは、上のコマンドでコンパイルできます。
+
+2017年の書式に基づいているため、投稿の前に最新の執筆要項を https://robomech.org/ で確認してください。
 
 下記のパッケージに基づいています。
-* BXjscls: [https://github.com/zr-tex8r/BXjscls](https://github.com/zr-tex8r/BXjscls)
-* LuaTeX-ja: [https://www.ctan.org/pkg/luatexja?lang=en](https://www.ctan.org/pkg/luatexja?lang=ja)
+
+- BXjscls: https://github.com/zr-tex8r/BXjscls
+- LuaTeX-ja: https://www.ctan.org/pkg/luatexja
+
+## 🤖 Agent Rules
+
+AI agents follow [`AGENTS.md`](AGENTS.md).
