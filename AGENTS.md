@@ -29,8 +29,9 @@ This public repository holds the template of ROBOMECH 2017, the Robotics and Mec
 - Treat a permission as given for one change only, and leave every other change in the working tree for the owner to review.
 - Match the commit messages of the history, which are one imperative sentence that opens with a capital and has no type prefix, such as `Fix Japanese dimension units`.
 - Close a commit written by an agent with `Co-authored-by: <agent and model> <noreply address>` after a blank line, while the owner stays the author.
-- Work on `dev`, and start a branch from the latest `dev` of the remote only for unattended work or when the owner asks for one, named `<type>/<description>` with a description that opens with an imperative verb, such as `fix/update-readme-links`.
-- Never push to `main` directly, since `main` holds the published template and receives `dev` only when the owner asks.
+- Never delete `main` or `dev`, the two permanent and protected branches.
+- Work on `dev`, the principal working branch, and start a branch from the latest `dev` of the remote only for unattended work or when the owner asks for one, named `<type>/<description>` with a description that opens with an imperative verb, such as `fix/update-readme-links`.
+- Never push to `main` directly, since `main` is the default branch, holds the published template, and receives `dev` only when the owner asks.
 - Never put a secret, such as a token, a password, or an API key, in a tracked file, a commit message, or a log.
 - Change only what was asked, match the style of the file, and never reformat a line that the change does not touch.
 - Keep every working file, such as a script, a download, a log, or a draft, in the folder `_tmp/` at the root of the repository, which Git ignores, and never in `/tmp`, in another folder outside the repository, or in the scratch folder that an agent proposes, since a restart of the computer can erase them.
